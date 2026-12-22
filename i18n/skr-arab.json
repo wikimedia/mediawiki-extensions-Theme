@@ -1,8 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"theme-prefs-label": "مرکزی خیال:"
+	"apihelp-themelist-summary": "ساریاں سکناں تے اوہناں دے تھیماں دی لسٹ گھنو",
+	"apihelp-themelist-example-1": "ساریاں سکناں تے اوہناں دے تھیماں دی لسٹ گھنو",
+	"theme-prefs-label": "تھیم:",
+	"theme-livepreview-note": "نوٹ کرو جو تساں صرف $1 تھیم دا جائزہ گھندے او۔ تبدیلیاں مستقل کرݨ کیتے، ہیٹھاں \"save\" بٹݨ دباؤ۔",
+	"theme-unsupported-skin": "جیڑھا سکن تساں فی الحال ورتیندے او او تھیماں دی حمایت کائنی کریندا۔ جے تساں غیر طے شدہ تھیم ورتݨ چاہندے او تاں مہربانی کر کے کوئی ٻیا سکن ورتو۔",
+	"theme-desc": "وکی دے سکناں دے CSS متبادل نصب کرݨ کوں قابو کریندے"
 }
